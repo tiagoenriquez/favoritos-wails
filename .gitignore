@@ -1,0 +1,17 @@
+build
+frontend/dist
+frontend/node_modules
+
+# Arquivos temporários e de sistema
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# Executáveis gerados
+favoritos-wails
+*.exe
+*.out
+
+# Banco de dados local
+*.db
